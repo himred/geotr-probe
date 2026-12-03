@@ -1,0 +1,5 @@
+# only the source enters the build context
+*
+!go.mod
+!proto/
+!cmd/
